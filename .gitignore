@@ -49,3 +49,7 @@ yarn-error.log*
 .claude
 
 img/photos/
+deploy.sh
+
+# Full-resolution logo masters (web versions live in img/)
+img/source/
